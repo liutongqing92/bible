@@ -1,0 +1,95 @@
+.atlas,.aWorkspace,#aLeft,#aRight,.aField{display:flex;min-height:0;min-width:0}
+.atlas,.aWorkspace,.aField{flex:1}
+.atlas,#aLeft,#aRight{flex-direction:column}
+.aWorkspace{position:relative;isolation:isolate}
+.aTop,.aTabs,.aOptions,.aControls,.aTime,#aEras,.aHeadBar{display:flex;align-items:center}
+.aTop,.aTime{padding:0 20px;gap:10px;flex:none}
+.aTop{height:54px;border-bottom:1px solid var(--line)}
+.aTop>[data-at=drawer]{display:none}
+.aTabs{height:100%;gap:14px}
+.aTabs button{height:100%;padding:0 8px;border-bottom:3px solid transparent;font-size:14px;white-space:nowrap}
+.aTabs button.on{border-color:var(--green);color:var(--green);font-weight:600}
+.aOptions{margin-left:auto;gap:16px;font-size:13px;color:var(--green)}
+#aLeft{background:var(--side);width:254px;border-right:1px solid var(--line)}
+#aHead{padding:16px 14px 11px;flex:none}
+#aHead select{font-size:14px;width:100%}
+#aHead .field{background:var(--bg);font-size:14px}
+#aList,#aContent{overflow:auto;padding:0 14px 25px;flex:1;position:relative}
+#aList h4{margin:12px 5px 7px}
+#aList p,#aContent p{font-size:14px;line-height:1.8;margin:12px 0}
+#aContent h3,#aHead h3{font:700 21px/1.65 var(--serif);color:var(--deep)}
+.aRow{display:flex;width:100%;justify-content:start;padding:10px 7px;gap:10px;font-size:14px;text-align:left;line-height:1.5;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.aRow span{flex:1}
+.aRow svg{color:var(--green)}
+.aRow b{border:1px solid var(--line);color:var(--green);background:var(--bg);border-radius:50%;font-size:12px;flex:none;width:25px;height:25px;display:grid;place-items:center}
+.aRow small,#aContent small{display:block;margin-top:3px}
+.aRow:hover,.aRow.current,.aVerse:hover,.aVerse.active{background:var(--pale);color:var(--deep)}
+.aControls{gap:6px;justify-content:space-between;font-size:14px;color:var(--green);margin:7px 0}
+.aControls button{white-space:nowrap;min-height:30px}
+.aControls select{flex:1;min-width:0}
+.aControls .aPlay{border-radius:6px;background:var(--green);color:var(--bg);padding:5px 14px}
+.aField{position:relative;isolation:isolate;overflow:hidden}
+#geo{position:absolute;inset:0;background:#91bbca;z-index:0;font-family:"Microsoft YaHei UI","PingFang SC",system-ui,sans-serif}
+#geo .leaflet-control-scale-line{color:#1d3c41;background:#ffffffb8;border-color:#29444b}
+#geo .leaflet-control-scale{margin:0 0 12px 12px}
+.night .atlasBase{filter:brightness(.8)}
+.geoTag{display:flex;justify-content:center;align-items:center;white-space:nowrap;color:#173b50;font-size:14px;font-weight:600;text-shadow:-1px -1px 1px #fff,1px 1px 1px #fff,-1px 1px 1px #fff,1px -1px 1px #fff,0 0 5px white}
+.geoDot{color:white;text-shadow:none;font-size:12px;background:#214c5b;box-shadow:0 1px 3px #223c4c66;border-radius:50%;border:2px solid #fff}
+.geoDot.tentative{background:#fcf9ee;border-color:#3b6972}
+.geoDot.routeDot{background:#8c432a;border-width:1.6px}
+.geoDot.hot{background:#c1402a;box-shadow:0 0 0 5px #ffe4969e;border-color:#fff}
+.geoName.hot,.geoName:hover{color:#9d311a}
+.geoRegion,.geoWater{font-size:16px;pointer-events:none;color:#95451e;font-weight:700}
+.geoWater{color:#125679;font-size:14px}
+.aZoom,.aInfo,#aLegend{position:absolute;border-radius:6px;box-shadow:0 2px 10px #152d2524;background:var(--bg);font-size:12px}
+.aZoom{right:14px;top:14px;display:grid;padding:3px}
+.aInfo{right:12px;bottom:11px;padding:4px 8px}
+#aLegend{top:14px;left:14px;padding:6px 11px;pointer-events:none}
+#aRight{width:clamp(276px,26%,405px);border-left:1px solid var(--line)}
+#aRight[hidden]{display:none}
+.aHeadBar{justify-content:space-between;padding:8px 12px 8px 18px;font-size:14px;flex:none;border-bottom:1px solid var(--line)}
+#aContent{padding:14px 18px 26px}
+#aContent .aQuote{font:17px/1.85 var(--serif);border-left:3px solid var(--gold);padding-left:12px}
+.aVerse{font:17px/1.9 var(--serif);display:flex;padding:6px;text-align:left;align-items:baseline;width:100%;justify-content:flex-start}
+.aVerse sup{font:13px Georgia;color:var(--gold);min-width:20px}
+.aTime{border-top:1px solid var(--line);min-height:62px;gap:4px}
+#aEras{flex:1;gap:6px;overflow:auto}
+#aEras button{padding:9px 10px;font-size:13px;white-space:nowrap;flex:1;border-radius:5px}
+#aEras button:hover{background:var(--fill)}
+#aEras .on,.aSites .on{background:var(--pale);color:var(--green);font-weight:700}
+#aRange{accent-color:var(--green);width:15%;margin-left:18px}
+#popup:has(.aPlan){width:min(730px,94vw)}
+.aPlan{position:relative}
+.aPlan img{width:100%;display:block;border-radius:5px}
+.aPlan button{position:absolute;transform:translate(-50%,-50%);border-radius:50%;width:30px;height:30px;background:#285e4f;color:white;border:2px solid white;font-weight:600}
+.aPlan .on{background:#b04325}
+.aSites{margin:12px 0}
+@media(max-width:1100px){
+#aLeft{width:220px}
+.aTabs{gap:5px}
+.aTime,.aTop{padding:0 10px}
+#aRange{display:none}
+}
+@media(max-width:850px){
+.aTop>[data-at=drawer]{display:flex}
+#aLeft{display:none;position:absolute;left:0;top:0;bottom:0;z-index:3;width:min(82vw,300px);box-shadow:var(--shadow)}
+.drawerOpen #aLeft{display:flex}
+.aWorkspace{flex-direction:column}
+#aRight{width:100%;height:42%;border-top:1px solid var(--line)}
+.aTime{min-height:49px;padding:0 5px}
+.aTop{height:46px;gap:4px;padding:0 5px}
+.aTabs{gap:0;justify-content:space-around;flex:1}
+.aTabs button{padding:0 4px;font-size:13px}
+.aOptions{gap:3px}
+.aZoom{right:6px;top:7px}
+#aLegend{left:7px;top:7px;font-size:11px}
+.aPlan button{width:23px;height:23px;font-size:12px}
+.aInfo{bottom:5px;right:6px;font-size:11px}
+}
+@media(max-width:550px){
+.aTabs svg,[data-at=language]{display:none}
+.aTabs button{font-size:12px}
+.reader .bar .arrows{display:none}
+.aTime .tool{width:29px}
+}
+@media(max-width:830px) and (min-width:761px){.reader .bar .arrows{display:none}}
